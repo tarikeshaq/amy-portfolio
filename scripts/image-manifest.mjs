@@ -38,7 +38,8 @@ export const entries = [
   ["thought-partner/02-citation-format-examples-square@2x.png", "work/thought-partner/02-citation-format-examples", 1096],
   ["thought-partner/03-chatbot-citations-before-square@2x.png", "work/thought-partner/03-chatbot-citations-before", 1252],
   ["thought-partner/04-knowledge-base-disclaimer-square@2x.png", "work/thought-partner/04-knowledge-base-disclaimer", 1342],
-  ["thought-partner/05-trust-levers-diagram-square@2x.png", "work/thought-partner/05-trust-levers-diagram", 2880],
+  // Full artwork (Amy, 2026-12): 1481 wide at 1440; the page edges crop it to the Figma frame.
+  ["thought-partner/05-trust-levers-diagram-full.webp", "work/thought-partner/05-trust-levers-diagram", 2962],
   ["thought-partner/06-stage-1-problem-statement@2x.png", "work/thought-partner/06-stage-1-problem-statement", 976],
   ["thought-partner/07-stage-2-root-cause-questions@2x.png", "work/thought-partner/07-stage-2-root-cause-questions", 1110],
   ["thought-partner/08-escape-hatch-comparison-square@2x.png", "work/thought-partner/08-escape-hatch-comparison", 2640],

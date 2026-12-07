@@ -2,6 +2,14 @@
 
 Newest first. One entry per milestone.
 
+## 2026-12-07 — Trust-levers diagram shows its full width on wide screens
+
+- Amy supplied the uncropped diagram (transparent, 1481px wide at the 1440 frame). New
+  `Figure` prop `fullW`: from `lg` the image grows past both sides of its box inside a
+  window-wide frame, so at 1440 it's cropped exactly like Figma (~20px each side) and
+  from ~1481px wide the whole diagram shows. No horizontal page overflow.
+- Phone scroller min width 980 → 1008 so the diagram's content stays the same size.
+
 ## 2026-12-07 — Scroll-reveal animations
 
 - Content across the site fades up 24px the first time it scrolls into view, once per
