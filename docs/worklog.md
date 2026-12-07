@@ -15,6 +15,10 @@ Newest first. One entry per milestone.
   into `05-cost-value-quadrant-recircled-square@2x.png` so the repainted green circle
   stays. The WebP was encoded with sharp's bundled libvips at the pipeline's settings
   (q82, effort 6); Node wasn't available on this machine.
+## 2026-12-07 — Trust-levers diagram redrawn to fit the frame
+
+- Amy redrew the diagram in Figma so the whole ellipse fits inside the 1440 frame
+  (`3288:11457`, 1440 × 1001). Re-exported at 2x; same full-bleed `Figure`, nothing cropped.
 
 ## 2026-12-07 — Scroll-reveal animations
 
