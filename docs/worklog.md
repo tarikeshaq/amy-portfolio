@@ -2,6 +2,13 @@
 
 Newest first. One entry per milestone.
 
+## 2026-12-07 — "policymakers" in the trust-levers diagram
+
+- The diagram's top pill now reads "How do policymakers decide to trust something?".
+  Amy fixed it in Figma (pill `3288:11503`); the whole frame `3288:11457` was re-exported
+  at 2x after a pixel diff showed the pill text was the only change.
+- Node 22 now lives in `~/.local/node` on Amy's machine (linked into `~/.local/bin`).
+
 ## 2026-12-07 — Proofreading pass
 
 - Applied Amy's proofreading sheet across the footer, About page and both case studies:
