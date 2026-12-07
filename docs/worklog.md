@@ -2,6 +2,15 @@
 
 Newest first. One entry per milestone.
 
+## 2026-12-07 — Scroll-reveal animations
+
+- Content across the site fades up 24px the first time it scrolls into view, once per
+  page load (`components/ScrollReveal.tsx`, styles at the end of `app/globals.css`).
+- Opt in with `data-reveal` on an element, or `data-reveal-children` on a wrapper to
+  reveal each child (every case-study `Block` does this; every collage `Piece` is tagged).
+- Off for visitors who prefer reduced motion, and nothing is hidden without JavaScript;
+  a CSS failsafe shows everything after 2s if the observer never starts.
+
 ## 2026-11-11 — HOME link lands at the top
 
 - Clicking HOME from another page glided down to the footer. Next 16 no longer pauses

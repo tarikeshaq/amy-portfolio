@@ -32,12 +32,12 @@ export default function Home() {
             sizes="63vw"
             className="pointer-events-none absolute top-0 right-0 -z-10 w-[max(62.96%,20rem)] select-none"
           />
-          <h1 className="text-display flex items-center gap-[0.25em] text-plum">
+          <h1 data-reveal className="text-display flex items-center gap-[0.25em] text-plum">
             Hi! I’m Amy
             {/* Stick figure is 2.7em tall in Figma but must not push the next line down. */}
             <Image src={stickfigure} alt="" className="-my-[0.74em] h-[2.7em] w-auto" priority />
           </h1>
-          <p className="text-display mt-[clamp(1.5rem,4.2vw,3.75rem)] max-w-[15.6em] text-plum">
+          <p data-reveal className="text-display mt-[clamp(1.5rem,4.2vw,3.75rem)] max-w-[15.6em] text-plum">
             I design AI products that <br className="hidden md:inline" />
             <span className="underline decoration-from-font underline-offset-[0.12em]">users trust</span> and{" "}
             <br className="hidden md:inline" />
@@ -49,12 +49,12 @@ export default function Home() {
 
         {/* Selected work (3081:3783). */}
         <section id="work" aria-labelledby="work-heading" className="mt-[clamp(5rem,11.7vw,10.5rem)] px-5">
-          <h2 id="work-heading" className="text-display text-plum">
+          <h2 id="work-heading" data-reveal className="text-display text-plum">
             Selected work
           </h2>
           <ul className="mt-[clamp(1.5rem,3.3vw,3rem)] flex flex-col gap-[clamp(5rem,11.7vw,10.5rem)]">
             {caseStudies.map(({ slug, title, tag }) => (
-              <li key={slug}>
+              <li key={slug} data-reveal>
                 <Link href={`/work/${slug}/`} className="group block max-w-[73.875rem]">
                   <h3 className="text-title text-plum decoration-from-font underline-offset-[0.12em] group-hover:underline">
                     {title}

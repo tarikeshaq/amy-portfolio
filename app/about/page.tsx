@@ -30,8 +30,8 @@ export default function About() {
         {/* Intro (3157:10357): heading + paragraph, portrait flush right. */}
         <section className="flex flex-col gap-6 px-5 pt-28 lg:flex-row lg:items-center lg:gap-[3.82cqw] lg:pt-0 lg:pr-0">
           <div className="flex flex-col gap-4 lg:flex-row lg:gap-[1.875cqw]">
-            <h1 className="text-display shrink-0 text-plum lg:text-[5.5556cqw]">As a designer</h1>
-            <p className={`${collageBody} max-w-[566px] lg:w-[39.3cqw]`}>
+            <h1 data-reveal className="text-display shrink-0 text-plum lg:text-[5.5556cqw]">As a designer</h1>
+            <p data-reveal className={`${collageBody} max-w-[566px] lg:w-[39.3cqw]`}>
               I was a business school grad working in accounting when I realized I wanted to do something more
               creative. I spent all my time after work learning: taking courses, connecting with other designers, and
               designing for small businesses.
@@ -44,6 +44,7 @@ export default function About() {
           <Image
             src={portrait}
             alt="Amy smiling at a restaurant table."
+            data-reveal
             priority
             sizes="(min-width: 1024px) 23vw, 60vw"
             className="w-3/5 self-end lg:ml-auto lg:w-[22.71cqw]"

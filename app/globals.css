@@ -95,3 +95,30 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/*
+ * Scroll reveal (components/ScrollReveal.tsx): content fades up 24px the first
+ * time it scrolls into view. `html.reveal` is set by an inline script in
+ * layout.tsx only when motion is allowed, so without JS nothing is hidden.
+ * If the observer never starts, the failsafe animation shows everything after 2s.
+ */
+html.reveal :is([data-reveal], [data-reveal-children] > *):not([data-revealed]) {
+  opacity: 0;
+  transform: translateY(1.5rem);
+}
+html.reveal:not(.reveal-armed) :is([data-reveal], [data-reveal-children] > *) {
+  animation: reveal-failsafe 0s 2s forwards;
+}
+/* Only while animating, so elements keep their own hover transitions afterwards. */
+html.reveal [data-revealed="animating"] {
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+@keyframes reveal-failsafe {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
