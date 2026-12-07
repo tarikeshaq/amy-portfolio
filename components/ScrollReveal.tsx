@@ -1,7 +1,9 @@
 "use client";
 
-import { usePathname } from "next/navigation";
 import { useEffect } from "react";
+
+/** An element to reveal: tagged itself, or a direct child of a tagged wrapper. */
+const TARGET = "[data-reveal], [data-reveal-children] > *";
 
 /**
  * Subtle fade-and-rise as content scrolls into view, once per page load.
@@ -11,24 +13,21 @@ import { useEffect } from "react";
  * inside another target is skipped so nothing animates twice.
  *
  * Each target animates the first time it enters the viewport, then stays put:
- * scrolling back up doesn't replay it. Navigating to a page (or reloading)
- * starts fresh. The hidden starting state lives in globals.css and only applies
- * once the inline script in layout.tsx has tagged <html> with `reveal`, so the
- * page stays fully visible without JavaScript or with reduced motion.
+ * scrolling back up doesn't replay it. A new page's content is new elements, so
+ * navigating (or reloading) starts fresh. Targets are picked up whenever they
+ * appear in the DOM, because on client-side navigation the new page can render
+ * after the URL changes.
+ *
+ * The hidden starting state lives in globals.css and only applies once the
+ * inline script in layout.tsx has tagged <html> with `reveal`, so the page stays
+ * fully visible without JavaScript or with reduced motion.
  */
 export function ScrollReveal() {
-  const pathname = usePathname();
-
   useEffect(() => {
     const root = document.documentElement;
     if (!root.classList.contains("reveal")) return;
 
-    const candidates = [
-      ...document.querySelectorAll<HTMLElement>("[data-reveal], [data-reveal-children] > *"),
-    ].filter((el) => !el.hasAttribute("data-revealed"));
-    const targets = candidates.filter((el) => !candidates.some((other) => other !== el && other.contains(el)));
-
-    const observer = new IntersectionObserver(
+    const intersection = new IntersectionObserver(
       (entries) => {
         // Things that come into view together cascade in, top to bottom.
         let i = 0;
@@ -39,16 +38,43 @@ export function ScrollReveal() {
           el.style.setProperty("--reveal-delay", `${delay}ms`);
           el.setAttribute("data-revealed", "animating");
           setTimeout(() => el.setAttribute("data-revealed", "done"), delay + 800);
-          observer.unobserve(el);
+          intersection.unobserve(el);
         }
       },
       { rootMargin: "0px 0px -8% 0px" },
     );
-    targets.forEach((el) => observer.observe(el));
-    // Hand control from the CSS failsafe to this observer.
+
+    const observed = new WeakSet<Element>();
+    const scan = () => {
+      for (const el of document.querySelectorAll(TARGET)) {
+        if (observed.has(el)) continue;
+        observed.add(el);
+        if (el.hasAttribute("data-revealed")) continue;
+        if (el.parentElement?.closest(TARGET)) {
+          // Nested inside another target: it moves with its parent.
+          el.setAttribute("data-revealed", "done");
+          continue;
+        }
+        intersection.observe(el);
+      }
+    };
+
+    let frame = 0;
+    const mutations = new MutationObserver(() => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(scan);
+    });
+    mutations.observe(document.body, { childList: true, subtree: true });
+    scan();
+    // Hand control from the CSS failsafe to these observers.
     root.classList.add("reveal-armed");
-    return () => observer.disconnect();
-  }, [pathname]);
+
+    return () => {
+      cancelAnimationFrame(frame);
+      mutations.disconnect();
+      intersection.disconnect();
+    };
+  }, []);
 
   return null;
 }

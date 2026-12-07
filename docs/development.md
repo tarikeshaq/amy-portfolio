@@ -63,7 +63,9 @@ from `design/extracted/<slug>.md`; the components convert them.
 Content fades up the first time it scrolls into view, once per page load; scrolling
 back doesn't replay it. Tag an element with `data-reveal`, or a wrapper with
 `data-reveal-children` to reveal each direct child (`Block` does this; every `Piece`
-is tagged). A target inside another target is skipped, so nesting is safe. The
+is tagged). A target inside another target is skipped, so nesting is safe. Targets
+are picked up whenever they appear (a MutationObserver), since after client-side
+navigation the new page can render after the URL changes. The
 starting state only applies under `html.reveal`, which an inline script in
 `app/layout.tsx` sets when the visitor allows motion: no JS or reduced motion means no
 hiding. Full-page screenshots must scroll through the page first (`shoot.mjs` does).
