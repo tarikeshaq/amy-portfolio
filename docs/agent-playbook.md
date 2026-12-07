@@ -98,7 +98,7 @@ Build pages from `components/case-study.tsx` blocks. Their props take Figma px.
 removing one, delete its folder and route, and fix the "See next project" links.
 
 **Fix copy typos from the original design.** Known candidates are listed at the end of
-`design/extracted/*.md`. Some are baked into images ("Euclidian graph", "feel like
+`design/extracted/*.md`. Some are baked into images ("feel like
 they are in control") and need a re-exported image.
 
 **Undo something already merged.** Open a PR that reverts it:
