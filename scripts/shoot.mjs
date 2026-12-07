@@ -26,6 +26,8 @@ for (const path of paths.length ? paths : ["/"]) {
       }
       window.scrollTo(0, 0);
     });
+    // Let the last scroll-reveal fades finish.
+    await page.waitForTimeout(1000);
     await page.waitForFunction(() => [...document.images].every((img) => img.complete));
     await page.waitForLoadState("networkidle");
     const slug = path.replace(/^\/|\/$/g, "").replaceAll("/", "_") || "home";

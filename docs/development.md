@@ -59,6 +59,15 @@ Text inside uses `collageBody` so it scales with the canvas on desktop.
 for Figma's 336/168/96/48px rhythm. Pass Figma px (`w`, `cols`, `gap`, `x`) straight
 from `design/extracted/<slug>.md`; the components convert them.
 
+## Scroll-reveal animations (`components/ScrollReveal.tsx`)
+Content fades up the first time it scrolls into view, once per page load; scrolling
+back doesn't replay it. Tag an element with `data-reveal`, or a wrapper with
+`data-reveal-children` to reveal each direct child (`Block` does this; every `Piece`
+is tagged). A target inside another target is skipped, so nesting is safe. The
+starting state only applies under `html.reveal`, which an inline script in
+`app/layout.tsx` sets when the visitor allows motion: no JS or reduced motion means no
+hiding. Full-page screenshots must scroll through the page first (`shoot.mjs` does).
+
 ## Responsive approach
 See [ADR 0004](adr/0004-responsive-strategy-for-desktop-only-design.md). In short:
 fluid type, `em` text measures, Figma proportions from `lg` up, stacked below;

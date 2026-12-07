@@ -54,6 +54,7 @@ export function Piece({
 }) {
   return (
     <div
+      data-reveal
       style={{ "--px": fpx(x), "--py": fpx(y), "--pw": fpx(w) } as CSSProperties}
       className={`relative lg:absolute lg:top-(--py) lg:left-(--px) lg:w-(--pw) ${className}`}
     >

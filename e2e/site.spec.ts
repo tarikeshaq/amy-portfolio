@@ -94,6 +94,21 @@ test("nav HOME link lands at the top of the home page", async ({ page }) => {
   await atTop();
 });
 
+test("content fades in once, the first time it scrolls into view", async ({ page }) => {
+  await page.goto("/");
+  const links = page.getByRole("contentinfo").locator("[data-reveal]").last();
+  // Below the fold: waiting to be revealed.
+  await expect(links).toHaveCSS("opacity", "0");
+  await links.scrollIntoViewIfNeeded();
+  await expect(links).toHaveAttribute("data-revealed", "done");
+  await expect(links).toHaveCSS("opacity", "1");
+  // Scrolling away and back doesn't replay it.
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+  await links.scrollIntoViewIfNeeded();
+  await expect(links).toHaveAttribute("data-revealed", "done");
+  await expect(links).toHaveCSS("opacity", "1");
+});
+
 test("unknown paths render the styled 404", async ({ page }) => {
   const res = await page.goto("/does-not-exist/");
   expect(res?.status()).toBe(404);

@@ -23,6 +23,7 @@ export function Footer({ overlap = false }: { overlap?: boolean }) {
           image pixels and looks the same strength at every screen size. */}
       <svg
         aria-hidden
+        data-reveal
         viewBox={`0 0 ${orchid.width} ${orchid.height}`}
         className="relative w-[80%] overflow-visible md:absolute md:top-0 md:left-0 md:w-[52.43%]"
       >
@@ -44,7 +45,7 @@ export function Footer({ overlap = false }: { overlap?: boolean }) {
           filter="url(#footer-orchid-motion-blur)"
         />
       </svg>
-      <div className="pointer-events-auto relative flex flex-col items-start gap-[clamp(1.5rem,3.3vw,3rem)] px-5 pt-4 pb-8 md:absolute md:top-[65.53%] md:right-[1.67%] md:left-[49.17%] md:p-0 md:py-6">
+      <div data-reveal className="pointer-events-auto relative flex flex-col items-start gap-[clamp(1.5rem,3.3vw,3rem)] px-5 pt-4 pb-8 md:absolute md:top-[65.53%] md:right-[1.67%] md:left-[49.17%] md:p-0 md:py-6">
         <ul className="flex flex-col items-start gap-[clamp(0.75rem,1.7vw,1.5rem)]">
           <li>
             <a href={site.linkedin} className="text-label block bg-plum text-lime hover:underline">

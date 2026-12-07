@@ -46,7 +46,12 @@ export function Block({
   className?: string;
   children: ReactNode;
 }) {
-  return <div className={`${s ? space[s] : ""} ${className}`}>{children}</div>;
+  return (
+    // Each child fades up on its own as it scrolls into view (components/ScrollReveal.tsx).
+    <div data-reveal-children className={`${s ? space[s] : ""} ${className}`}>
+      {children}
+    </div>
+  );
 }
 
 // ---------------------------------------------------------------- text
