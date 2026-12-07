@@ -49,7 +49,7 @@ export function Footer({ overlap = false }: { overlap?: boolean }) {
         <ul className="flex flex-col items-start gap-[clamp(0.75rem,1.7vw,1.5rem)]">
           <li>
             <a href={site.linkedin} className="text-label block bg-plum text-lime hover:underline">
-              Find me on Linkedin
+              Find me on LinkedIn
             </a>
           </li>
           <li>

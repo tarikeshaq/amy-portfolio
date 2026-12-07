@@ -47,7 +47,7 @@ export default function ComputeCostsCaseStudy() {
               src={hero}
               w={1108}
               priority
-              alt="PolicyCopilot visualisations: a bubble chart of policies plotted by approval date against relevancy, with bubbles sized and coloured by funding and issuing body and a detail card open for a West Africa wildlife-management project; below it, a Gantt timeline of six Kenyan youth-employment policies from 2004 to present."
+              alt="PolicyCopilot visualizations: a bubble chart of policies plotted by approval date against relevancy, with bubbles sized and coloured by funding and issuing body and a detail card open for a West Africa wildlife-management project; below it, a Gantt timeline of six Kenyan youth-employment policies from 2004 to present."
             />
           </Piece>
           <Piece x={20} y={51} w={715} className="order-1 col-span-2">
@@ -55,7 +55,7 @@ export default function ComputeCostsCaseStudy() {
               title="Cutting compute costs by 30% by redesigning AI responses around common tasks"
               titleClassName="lg:text-[5.5556cqw]"
               meta={[
-                "AI Product design",
+                "AI product design",
                 "Role: lead product designer",
                 "Team: product manager, data scientist, 2 engineers, policy consultant",
               ]}
@@ -64,7 +64,7 @@ export default function ComputeCostsCaseStudy() {
           </Piece>
           <Piece x={328} y={726} w={933} className="order-3 col-span-2">
             <p className={collageBody}>
-              PolicyCopilot is a tool used by policy-makers to diagnose policy problems. The tool included an AI chat
+              PolicyCopilot was a tool used by policymakers to diagnose policy problems. The tool included an AI chat
               that helped users retrieve evidence from a curated knowledge base.
             </p>
           </Piece>
@@ -156,7 +156,7 @@ export default function ComputeCostsCaseStudy() {
           {/* 11 */}
           <Block space="chapter">
             <H2 w={935}>
-              Visual answers cost more per message but less per task because one visual replaced on average 2-4
+              Visual answers cost more per message but less per task because one visual replaced on average 2–4
               follow-ups
             </H2>
             <P w={935}>
@@ -180,17 +180,17 @@ export default function ComputeCostsCaseStudy() {
               w={1209}
               scrollMin={820}
               className="mt-[clamp(1.75rem,3.33vw,3rem)]"
-              alt="Quadrant chart plotting six candidate visual types by user value and compute cost, each with a photo of its paper sketch: Venn diagram and scatter plot (low value), flowchart (low cost), Euclidian graph (high value, high cost), and bubble chart and Gantt chart (high value, low cost). A hand-drawn green circle surrounds the bubble and Gantt charts: “These visuals were selected as the ones to build”."
+              alt="Quadrant chart plotting six candidate visual types by user value and compute cost, each with a photo of its paper sketch: Venn diagram and scatter plot (low value), flowchart (low cost), Euclidean graph (high value, high cost), and bubble chart and Gantt chart (high value, low cost). A hand-drawn green circle surrounds the bubble and Gantt charts: “These visuals were selected as the ones to build”."
             />
           </Block>
 
           {/* 14–16 */}
           <Block space="chapter">
-            <H2 w={1197}>Each visual answered questions users previously needed several follow-ups to answer</H2>
+            <H2 w={1197}>Each visual answered questions that previously took users several follow-ups</H2>
           </Block>
           <Block space="double">
             <BeforeAfter
-              prompt="“Show me policy timeline for youth unemployment in Kenya”"
+              prompt="“Show me a policy timeline for youth unemployment in Kenya”"
               cols={[535, 577]}
               gap={85}
               before={{
@@ -216,14 +216,14 @@ export default function ComputeCostsCaseStudy() {
               gap={25}
               before={{
                 caption:
-                  "Text responses did not reveal patterns and required a new followup question to obtain new information",
+                  "Text responses did not reveal patterns and required a follow-up question to get more information",
                 src: beforeWestAfrica,
                 w: 407,
                 alt: "Before: a text-only chat about West African conservation policy since 2016, where the user asks three successive questions and receives long paragraphs each time.",
               }}
               after={{
                 caption:
-                  "Sizing bubbles by funding received showed which projects attract funders without users comparing figures",
+                  "Sizing bubbles by funding received showed which projects attracted funders without users having to compare figures",
                 captionWidth: 549,
                 src: westAfricaBubbleDemo,
                 w: 577,
@@ -242,7 +242,7 @@ export default function ComputeCostsCaseStudy() {
               <Stats
                 title="Stats"
                 items={[
-                  { value: "-30%", label: "change in compute cost per task" },
+                  { value: "−30%", label: "change in compute cost per task" },
                   { value: "6 → 2", label: "average messages per task", labelWidth: 140 },
                   {
                     value: "+45%",

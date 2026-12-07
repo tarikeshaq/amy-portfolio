@@ -37,7 +37,7 @@ export default function About() {
               designing for small businesses.
               <br />
               <br />
-              Because of my background, I find one of my super powers as a designer is understanding stakeholders and
+              Because of my background, I find one of my superpowers as a designer is understanding stakeholders and
               designing with business objectives in mind.
             </p>
           </div>
@@ -67,7 +67,7 @@ export default function About() {
           </Piece>
           <Piece x={496} y={170} w={921} className="col-span-2">
             <p className={collageBody}>
-              I make jewelry! I enrolled in jewelry making classes at a local college and go to local gem shows to
+              I make jewelry! I enrolled in jewelry-making classes at a local college and go to local gem shows to
               source stones. My goal this year is to design my own jewelry using the stones I sourced.
             </p>
             <ul className="mt-4 grid grid-cols-3 gap-2 lg:mt-[1.6667cqw] lg:gap-[2.2917cqw]">
@@ -90,8 +90,7 @@ export default function About() {
               I love browsing vintage stores for home items and fashion.
               <br />
               <br />
-              On vacation, I see it just another way to absorb culture and discover new design styles that may be
-              referenced in my design work.
+              I see travel as another way to absorb culture and discover design styles I can bring into my work.
             </p>
           </Piece>
           <Piece x={1061.5} y={49} w={275} className="self-end">

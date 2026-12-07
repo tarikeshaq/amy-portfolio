@@ -32,7 +32,7 @@ and add commits to it. Don't open a second PR for the same change.
 | On the site | File |
 |---|---|
 | Nav bar (HOME / WORK / ABOUT / RESUME / CONTACT) | `components/TopNav.tsx` |
-| Footer (orchid, "Find me on Linkedin", "Email me", credit line) | `components/Footer.tsx` |
+| Footer (orchid, "Find me on LinkedIn", "Email me", credit line) | `components/Footer.tsx` |
 | Email address, LinkedIn URL, resume link, browser-tab title, site description | `lib/site.ts` |
 | List of case studies (titles + order on the home page) | `lib/site.ts` → `caseStudies` |
 | Home page: hero ("Hi! I'm Amy"), stick figure, "Selected work" cards | `app/page.tsx` |
@@ -98,7 +98,7 @@ Build pages from `components/case-study.tsx` blocks. Their props take Figma px.
 removing one, delete its folder and route, and fix the "See next project" links.
 
 **Fix copy typos from the original design.** Known candidates are listed at the end of
-`design/extracted/*.md`. Some are baked into images ("Euclidian graph", "feel like
+`design/extracted/*.md`. Some are baked into images ("feel like
 they are in control") and need a re-exported image.
 
 **Undo something already merged.** Open a PR that reverts it:

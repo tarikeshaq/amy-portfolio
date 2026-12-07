@@ -2,6 +2,19 @@
 
 Newest first. One entry per milestone.
 
+## 2026-12-07 — Proofreading pass
+
+- Applied Amy's proofreading sheet across the footer, About page and both case studies:
+  "LinkedIn", hyphenation, tense, comma and agreement fixes, an en dash for "2–4" and a
+  true minus in "−30%".
+- House style: "policymakers" (no hyphen); past tense for the PolicyCopilot intro;
+  Canadian spelling in alt text (-our, -ize: "coloured", "visualizations"); body
+  paragraphs on the thought-partner page end with a period (headings don't).
+- Quadrant chart now reads "Euclidean graph": Amy fixed it in Figma (node `3288:11180`,
+  in "[For babe] Final Portfolio"), and only that card was pasted from the 2x export
+  into `05-cost-value-quadrant-recircled-square@2x.png` so the repainted green circle
+  stays. The WebP was encoded with sharp's bundled libvips at the pipeline's settings
+  (q82, effort 6); Node wasn't available on this machine.
 ## 2026-12-07 — Trust-levers diagram redrawn to fit the frame
 
 - Amy redrew the diagram in Figma so the whole ellipse fits inside the 1440 frame
