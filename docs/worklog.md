@@ -2,6 +2,17 @@
 
 Newest first. One entry per milestone.
 
+## 2026-12-07 — Proofreading pass
+
+- Applied Amy's proofreading sheet across the footer, About page and both case studies:
+  "LinkedIn", hyphenation, tense, comma and agreement fixes, an en dash for "2–4" and a
+  true minus in "−30%".
+- House style: "policymakers" (no hyphen); past tense for the PolicyCopilot intro;
+  Canadian spelling in alt text (-our, -ize: "coloured", "visualizations"); body
+  paragraphs on the thought-partner page end with a period (headings don't).
+- "Euclidian graph" is fixed in the quadrant chart's alt text only; the chart image
+  still has the typo baked in.
+
 ## 2026-12-07 — Scroll-reveal animations
 
 - Content across the site fades up 24px the first time it scrolls into view, once per

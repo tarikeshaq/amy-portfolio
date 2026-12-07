@@ -52,7 +52,7 @@ for (const route of routes) {
 test("footer exposes contact links", async ({ page }) => {
   await page.goto("/");
   const footer = page.getByRole("contentinfo");
-  await expect(footer.getByRole("link", { name: "Find me on Linkedin" })).toHaveAttribute("href", /linkedin\.com/);
+  await expect(footer.getByRole("link", { name: "Find me on LinkedIn" })).toHaveAttribute("href", /linkedin\.com/);
   await expect(footer.getByRole("link", { name: "Email me" })).toHaveAttribute("href", `mailto:${site.email}`);
 });
 

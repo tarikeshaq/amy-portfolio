@@ -66,7 +66,7 @@ export default function ThoughtPartnerCaseStudy() {
           </Piece>
           <Piece x={351} y={726} w={933} className="order-3 col-span-2">
             <p className={`${collageBody} text-plum`}>
-              PolicyCopilot is a tool used by policy-makers to diagnose policy problems. The tool included an AI chat
+              PolicyCopilot was a tool used by policymakers to diagnose policy problems. The tool included an AI chat
               that helped users retrieve evidence from a curated knowledge base.
             </p>
           </Piece>
@@ -81,7 +81,7 @@ export default function ThoughtPartnerCaseStudy() {
                 {
                   label: "Context",
                   value:
-                    "70% of usability testing participants dropped off our AI chatbot because they didn't trust the sources it selected, even though its citations matched the academic papers they trust.",
+                    "70% of usability-testing participants abandoned our AI chatbot because they didn't trust the sources it selected, even though its citations matched the format of the academic papers they trust.",
                 },
                 {
                   label: "Approach",
@@ -115,7 +115,7 @@ export default function ThoughtPartnerCaseStudy() {
               </div>
               <div>
                 <P w={626} className="">
-                  ... our chatbot already gave them both in the same format so the lack of trust sat somewhere else
+                  ... our chatbot already gave them both in the same format, so the lack of trust sat somewhere else
                 </P>
                 <FramedVideo
                   src={chatbotBeforeDemo}
@@ -128,14 +128,14 @@ export default function ThoughtPartnerCaseStudy() {
           </Block>
           <Block space="content">
             <H2 w={1052}>
-              but 7/10 of usability testing participants mentioned “<em>not trusting the selected sources</em>” in our
-              AI chatbot, leading to high drop offs
+              but 7 of 10 usability-testing participants mentioned “<em>not trusting the selected sources</em>” in our
+              AI chatbot, leading to high drop-off
             </H2>
           </Block>
 
           {/* 8–9 */}
           <Block space="section">
-            <H2 w={1084}>Users asked us to explain how sources were vetted so I added a disclaimer.</H2>
+            <H2 w={1084}>Users asked us to explain how sources were vetted, so I added a disclaimer.</H2>
             <Highlight hug>Drop-off did not move</Highlight>
           </Block>
           <Block space="content">
@@ -146,14 +146,14 @@ export default function ThoughtPartnerCaseStudy() {
                 alt="The chat input “Describe the problem you’re working on…” with a new disclaimer beneath it: “100+ curated sources – top institutions (WHO, ILO, UN agencies) and peer-reviewed journals (The Lancet, BMJ). Vetted for credibility and recency, updated quarterly.”, tagged “Knowledge base disclaimers”."
               />
               <P w={478} className="">
-                After a week live, drop-off went from 70% to 65% across 42 sessions (no meaningful change)
+                After a week live, drop-off went from 70% to 65% across 42 sessions (no meaningful change).
               </P>
             </Columns>
           </Block>
 
           {/* 10–11 */}
           <Block space="chapter">
-            <H2 w={852}>I needed to make structural changes to the product. To start, I explored what levers cultivated trust</H2>
+            <H2 w={852}>I needed to make structural changes to the product. To start, I explored which levers built trust</H2>
             <P w={852}>I mapped how people decide to trust in general, then how policymakers do specifically.</P>
           </Block>
           <Block space="content">
@@ -162,15 +162,15 @@ export default function ThoughtPartnerCaseStudy() {
               w={1440}
               bleed
               scrollMin={980}
-              alt="Nested-ellipse diagram of trust levers. The inner ellipse, “How do people decide to trust something?”, holds Authorship (example: Wealthsimple’s risk-level picker; users trust the output because they trust the inputs) and Human in the loop (example: Claude Code’s approval prompt; the user keeps final authority). The outer ellipse, “How do policy-makers decide to trust something?”, adds Backing from a reputable journal (UNESCO, WHO, UNHCR logos; journals do rigorous vetting) and Transparency into methodology (users can verify the steps taken)."
+              alt="Nested-ellipse diagram of trust levers. The inner ellipse, “How do people decide to trust something?”, holds Authorship (example: Wealthsimple’s risk-level picker; users trust the output because they trust the inputs) and Human in the loop (example: Claude Code’s approval prompt; the user keeps final authority). The outer ellipse, “How do policymakers decide to trust something?”, adds Backing from a reputable journal (UNESCO, WHO, UNHCR logos; journals do rigorous vetting) and Transparency into methodology (users can verify the steps taken)."
             />
           </Block>
 
           {/* 12 */}
           <Block space="section">
             <P w={762} className="">
-              I realized our existing solutions had only considered gaining trust from only policy-makers but had not
-              considered how to gain a <strong className="font-bold">person’s trust</strong> in general
+              I realized our existing solutions had considered only how to earn policymakers’ trust, not{" "}
+              <strong className="font-bold">how people decide to trust in general</strong>.
             </P>
             <H2 w={737} className="mt-3">
               The solution needed to include users in determining the inputs that went into the results and give them
@@ -189,21 +189,21 @@ export default function ThoughtPartnerCaseStudy() {
             <Label>Stage 1: Defining the problem</Label>
             <P w={609} className="mt-1">
               The AI asks scoping questions and drafts a problem statement. The user confirms or corrects it, and only
-              then does the evidence check run against it
+              then does the evidence check run against it.
             </P>
             <Figure
               src={stage1}
               w={488}
               className="mt-[clamp(1.75rem,3.33vw,3rem)]"
-              alt="Stage 1: a “Problem statement” card summarising child labour in Bangladesh with an “Edit problem statement” button, followed by an “Evidence check” note citing ILO & UNICEF (2021) and Thévenon & Edmonds (2019), and a “Generate mindmap” button."
+              alt="Stage 1: a “Problem statement” card summarizing child labour in Bangladesh with an “Edit problem statement” button, followed by an “Evidence check” note citing ILO & UNICEF (2021) and Thévenon & Edmonds (2019), and a “Generate mindmap” button."
             />
           </Block>
           <Indent x={476}>
             <Block className="mt-10 lg:mt-0">
               <Label>Stage 2: Diagnosing root causes</Label>
               <P w={555} className="mt-1">
-                The user inputs their ideas on root causes or brings their own research and the system compares each
-                against the evidence
+                The user inputs their ideas on root causes or brings their own research, and the system compares each
+                against the evidence.
               </P>
               <Figure
                 src={stage2}
@@ -253,7 +253,7 @@ export default function ThoughtPartnerCaseStudy() {
               </ul>
               <p className={tag}>
                 It draws on the same vetted evidence, so less input means less specificity, never less rigour. The AI
-                doesn&apos;t fill gaps with guesses about the user&apos;s situation
+                doesn&apos;t fill gaps with guesses about the user&apos;s situation.
               </p>
               <Label className="mt-6">POV: user with more context (for comparison)</Label>
               <Figure
@@ -278,7 +278,7 @@ export default function ThoughtPartnerCaseStudy() {
                     labelWidth: 235,
                     label: (
                       <>
-                        sessions resulted in users using the AI’s evidence
+                        more sessions where users drew on the AI’s evidence
                         <br />
                         (a proxy for trust)
                       </>
@@ -291,11 +291,11 @@ export default function ThoughtPartnerCaseStudy() {
 
           {/* 22 */}
           <Block space="section">
-            <H2 w={857}>Users’ preferences are a weak signal that need to be tested</H2>
+            <H2 w={857}>Users’ preferences are a weak signal that needs to be tested</H2>
             <P w={857}>
               Next time, I would dig deeper by not only hearing what users have to say but also observing what users
               are <u className="decoration-from-font">doing</u>. Based on that, I would validate with quick prototypes
-              first before implementing something.
+              before building.
             </P>
           </Block>
 
