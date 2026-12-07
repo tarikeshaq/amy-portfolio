@@ -141,9 +141,6 @@ export function Prompt({ children }: { children: ReactNode }) {
  * `scrollMin`: on small screens keep the image at least this wide inside a
  * horizontal scroller instead of shrinking dense diagrams to illegibility.
  * `bleed`: full-bleed across the column's side padding (e.g. a 1440-wide diagram).
- * `fullW`: the artwork is wider than `w` and the Figma frame crops it. From `lg` the
- * image grows past both sides of its box by the same amount, inside a frame as wide
- * as the window (up to `fullW`): cropped like Figma at 1440, revealed on wider screens.
  */
 export function Figure({
   src,
@@ -151,7 +148,6 @@ export function Figure({
   w,
   scrollMin,
   bleed: isBleed = false,
-  fullW,
   className = "",
   imgClassName = "",
   priority = false,
@@ -161,39 +157,19 @@ export function Figure({
   w: number;
   scrollMin?: number;
   bleed?: boolean;
-  fullW?: number;
   className?: string;
   imgClassName?: string;
   priority?: boolean;
 }) {
-  const img = (
+  const image = (
     <Image
       src={src}
       alt={alt}
       priority={priority}
-      sizes={`(min-width: 1440px) ${fullW ?? w}px, ${Math.round(((fullW ?? w) / 1440) * 100)}vw`}
+      sizes={`(min-width: 1440px) ${w}px, ${Math.round((w / 1440) * 100)}vw`}
       style={{ maxWidth: `${w}px`, ...(scrollMin ? ({ "--scroll-min": `${scrollMin}px` } as CSSProperties) : {}) }}
-      className={`w-full ${scrollMin ? "min-w-(--scroll-min) lg:min-w-0" : ""} ${
-        fullW ? "lg:ml-[calc(50%-var(--full-img)/2)] lg:w-(--full-img) lg:max-w-none!" : ""
-      } ${imgClassName}`}
+      className={`w-full ${scrollMin ? "min-w-(--scroll-min) lg:min-w-0" : ""} ${imgClassName}`}
     />
-  );
-  // Frame: as wide as the window, capped at the full artwork, centred on the box.
-  // Image: the full artwork at the scale that makes the box's share `w` wide.
-  const image = fullW ? (
-    <div
-      style={
-        {
-          "--full-frame": `min(${fullW}px, 100vw)`,
-          "--full-img": `calc(min(100vw, ${w}px) * ${(fullW / w).toFixed(5)})`,
-        } as CSSProperties
-      }
-      className="lg:ml-[calc(50%-var(--full-frame)/2)] lg:w-(--full-frame) lg:overflow-x-clip"
-    >
-      {img}
-    </div>
-  ) : (
-    img
   );
   if (!scrollMin) return <figure className={`${isBleed ? bleed : ""} ${className}`}>{image}</figure>;
   return (

@@ -160,9 +160,8 @@ export default function ThoughtPartnerCaseStudy() {
             <Figure
               src={trustLevers}
               w={1440}
-              fullW={1481}
               bleed
-              scrollMin={1008}
+              scrollMin={980}
               alt="Nested-ellipse diagram of trust levers. The inner ellipse, “How do people decide to trust something?”, holds Authorship (example: Wealthsimple’s risk-level picker; users trust the output because they trust the inputs) and Human in the loop (example: Claude Code’s approval prompt; the user keeps final authority). The outer ellipse, “How do policy-makers decide to trust something?”, adds Backing from a reputable journal (UNESCO, WHO, UNHCR logos; journals do rigorous vetting) and Transparency into methodology (users can verify the steps taken)."
             />
           </Block>
