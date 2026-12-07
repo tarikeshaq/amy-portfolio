@@ -2,6 +2,11 @@
 
 Newest first. One entry per milestone.
 
+## 2026-12-07 — Trust-levers diagram redrawn to fit the frame
+
+- Amy redrew the diagram in Figma so the whole ellipse fits inside the 1440 frame
+  (`3288:11457`, 1440 × 1001). Re-exported at 2x; same full-bleed `Figure`, nothing cropped.
+
 ## 2026-12-07 — Scroll-reveal animations
 
 - Content across the site fades up 24px the first time it scrolls into view, once per
