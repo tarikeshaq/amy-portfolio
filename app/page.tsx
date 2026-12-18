@@ -39,9 +39,9 @@ export default function Home() {
           </h1>
           <p data-reveal className="text-display mt-[clamp(1.5rem,4.2vw,3.75rem)] max-w-[15.6em] text-plum">
             I design AI products that <br className="hidden md:inline" />
-            <span className="underline decoration-from-font underline-offset-[0.12em]">users trust</span> and{" "}
+            <span className="glow-pulse underline decoration-from-font underline-offset-[0.12em]">users trust</span> and{" "}
             <br className="hidden md:inline" />
-            <span className="underline decoration-from-font underline-offset-[0.12em]">
+            <span className="glow-pulse underline decoration-from-font underline-offset-[0.12em]">
               want to integrate into their workflows
             </span>
           </p>
